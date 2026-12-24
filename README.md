@@ -26,6 +26,7 @@
 
 - C#（top-level statements、LINQ）
 - .NET 5 主控台應用程式
+- 授權 Licence：我的解法用 [MIT 授權](LICENSE)。題目、函式簽名、範例和 `ListNode` 的定義來自 LeetCode，不包含在內。*My solutions are under the MIT licence. The problems, signatures, examples and `ListNode` definition are LeetCode's and are not covered.*
 
 ## 怎麼執行
 
